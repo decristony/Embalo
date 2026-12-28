@@ -1,7 +1,7 @@
 :HL["/Embalo/_next/static/chunks/1ccjtdydt4f5i.css","style"]
-:HL["/Embalo/_next/static/chunks/2g-7n-9mxhg35.css","style"]
+:HL["/Embalo/_next/static/chunks/1x2sw7qlszn7g.css","style"]
 :HC["/",""]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"handle","t":"d","k":"tenis-treino-branco","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"produto","h":262208,"c":"$Q2"}]]
-0:{"b":"1g6hbOSnmUrfxsbZBf3z7","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"tOc5RNS6HzyIMmeT0KkW6","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
