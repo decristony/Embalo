@@ -103,7 +103,7 @@ await cp(path.join(demo, "fotos"), fotos, { recursive: true })
 await Promise.all((await readdir(path.join(demo, "fotos"))).map(async (nome) => {
   const largura = Number(nome.match(/_(\d+)\.webp$/)[1])
   for (const w of [...imageSizes, ...deviceSizes].filter((w) => w < largura)) {
-    await sharp(path.join(demo, "fotos", nome)).resize(w).webp({ quality: 80 }).toFile(path.join(fotos, nome.replace(".webp", `-${w}.webp`)))
+    await sharp(path.join(demo, "fotos", nome)).resize(w).webp({ quality: 86 }).toFile(path.join(fotos, nome.replace(".webp", `-${w}.webp`)))
   }
 }))
 

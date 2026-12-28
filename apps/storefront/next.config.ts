@@ -23,6 +23,7 @@ const config: NextConfig = {
   images: {
     remotePatterns: remotePatterns(),
     formats: ["image/avif", "image/webp"],
+    qualities: [75, 88], // 88: capa em tela cheia
     // Só em desenvolvimento (S3 local em localhost) ou, de propósito, para medir um build de produção
     // na máquina local (IMAGES_ALLOW_LOCAL_IP=1). Em produção real a proteção contra SSRF fica ligada.
     dangerouslyAllowLocalIP: process.env.NODE_ENV !== "production" || process.env.IMAGES_ALLOW_LOCAL_IP === "1",

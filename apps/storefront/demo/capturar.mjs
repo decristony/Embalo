@@ -101,7 +101,7 @@ for (const [i, url] of urls.entries()) {
   const { width } = await sharp(buf).metadata()
   const nome = `${String(i + 1).padStart(2, "0")}_${width}.webp`
   // Já em webp entra como está; o resto é convertido
-  await writeFile(path.join(pasta, nome), /\.webp$/.test(url) ? buf : await sharp(buf).webp({ quality: 88 }).toBuffer())
+  await writeFile(path.join(pasta, nome), /\.webp$/.test(url) ? buf : await sharp(buf).webp({ quality: 92 }).toBuffer())
   texto = texto.replaceAll(`"${url}"`, `"/fotos/${nome}"`)
   textoPainel = textoPainel.replaceAll(`"${url}"`, `"/fotos/${nome}"`)
 }

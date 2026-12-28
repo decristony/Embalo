@@ -1,7 +1,7 @@
 Loja Embalo (ficticia). Fotos do Pexels, licenca Pexels (uso e modificacao liberados), baixadas em 28/12/2026.
 
 31259728 | Andrea Musto | https://www.pexels.com/photo/31259728/ | capa: etiqueta do top coberta; rosto verificado com rosto.py
-364308 | Aphiwat chuangchoem | https://www.pexels.com/photo/364308/ | gomos e costuras da foto; couro e luz refeitos, fundo trocado
+30767214 | Vaughan Willis | https://www.pexels.com/photo/30767214/ | bola de campo: close, fundo e luz trocados, ciscos removidos
 23491456 | Pranay Patel | https://www.pexels.com/photo/23491456/ | recorte, fundo trocado
 13869858 | Matheus Bertelli | https://www.pexels.com/photo/13869858/ | recorte, logotipos removidos, fundo trocado
 8532616 | Hanna Pad | https://www.pexels.com/photo/8532616/ | recorte, fundo trocado
@@ -11,4 +11,14 @@ Loja Embalo (ficticia). Fotos do Pexels, licenca Pexels (uso e modificacao liber
 37887283 | Elena Kravets | https://www.pexels.com/photo/37887283/ | logotipo removido, corte quadrado
 39624898 | Engin Akyurt | https://www.pexels.com/photo/39624898/ | corte quadrado
 7815024 | Mikhail Nilov | https://www.pexels.com/photo/7815024/ | corte quadrado
-8032761 | ver a página | https://www.pexels.com/photo/8032761/ | corte quadrado
+8032761 | MART PRODUCTION | https://www.pexels.com/photo/8032761/ | corte quadrado
+
+Acabamento, 28/12/2026 (baixadas com o ok do Tony). Só o fundo recebeu cor e luz; rosto e pele iguais à foto original.
+13464100 | Jordan Bergendahl | https://www.pexels.com/photo/13464100/ | capa: letra da calça trocada pela marca, faixa do tênis em volt, fundo de noite
+10341388 | cottonbro studio | https://www.pexels.com/photo/10341388/ | banner da quadra: nome na bola borrado, exposição geral mais clara
+12201296 | Kaio Murilo | https://www.pexels.com/photo/12201296/ | estádio: reflexo roxo removido
+4065512 | Magda Ehlers | https://www.pexels.com/photo/4065512/ | categoria Calçados: marca do tênis borrada
+13558754 | David Orlando Báez Cunha | https://www.pexels.com/photo/13558754/ | categoria Futebol
+6390244 | Tima Miroshnichenko | https://www.pexels.com/photo/6390244/ | categoria Treino
+4584275 | Ketut Subiyanto | https://www.pexels.com/photo/4584275/ | oferta e categoria Roupas: camiseta verde-petróleo virou preta
+6764613 | cottonbro studio | https://www.pexels.com/photo/6764613/ | categoria Basquete

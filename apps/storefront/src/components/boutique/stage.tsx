@@ -8,14 +8,18 @@ import { PauseIcon, PlayIcon } from "../app/icons"
 
 const INTERVAL = 7000
 
+/** A foto cobre a capa, que tem quase a altura da tela: a largura usada é a maior entre a tela e a altura vezes a proporção da foto. */
+const covers = ({ width, height }: Banner["image"]) => (width && height ? `max(100vw, ${Math.ceil((100 * width) / height)}vh)` : "100vw")
+
 /** Uma foto por tela: o navegador baixa só a do celular ou só a do computador, nunca as duas. */
 function Photo({ banner: b, first }: { banner: Banner; first: boolean }) {
-  const common = { alt: b.alt, fill: true, sizes: "100vw", ...(first ? { loading: "eager" as const, fetchPriority: "high" as const } : {}) }
-  const { props: wide } = getImageProps({ ...common, src: b.image.url })
-  const { props: tall } = getImageProps({ ...common, src: (b.mobile_image ?? b.image).url })
+  const mobile = b.mobile_image ?? b.image
+  const common = { alt: b.alt, fill: true, quality: 88, ...(first ? { loading: "eager" as const, fetchPriority: "high" as const } : {}) }
+  const { props: wide } = getImageProps({ ...common, src: b.image.url, sizes: covers(b.image) })
+  const { props: tall } = getImageProps({ ...common, src: mobile.url, sizes: covers(mobile) })
   return (
     <picture>
-      <source media="(min-width: 1024px)" srcSet={wide.srcSet} sizes="100vw" />
+      <source media="(min-width: 1024px)" srcSet={wide.srcSet} sizes={wide.sizes} />
       <img {...tall} alt={b.alt} className="object-cover" style={{ ...tall.style, ...(b.focal ? { objectPosition: `${b.focal.x}% ${b.focal.y}%` } : {}) }} />
     </picture>
   )

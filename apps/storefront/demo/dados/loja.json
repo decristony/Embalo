@@ -1349,7 +1349,7 @@
    "collection_id": null,
    "images": [
     {
-     "id": "img_01MAZ881HS5EJRK86Q1N4JYMCT",
+     "id": "img_01MAZBR9AP4BZDZ0947V4X6J79",
      "url": "/fotos/08_2000.webp",
      "rank": 0
     }
@@ -1663,9 +1663,9 @@
      "starts_at": null,
      "button_label": "Ver coleção",
      "mobile_image": {
-      "url": "/fotos/13_1080.webp",
-      "width": 1080,
-      "height": 1900
+      "url": "/fotos/13_1440.webp",
+      "width": 1440,
+      "height": 2533
      }
     },
     {
@@ -1686,9 +1686,9 @@
      "starts_at": null,
      "button_label": "Ver tênis",
      "mobile_image": {
-      "url": "/fotos/15_1080.webp",
-      "width": 1080,
-      "height": 1900
+      "url": "/fotos/15_1440.webp",
+      "width": 1440,
+      "height": 2533
      }
     },
     {
@@ -1709,9 +1709,9 @@
      "starts_at": null,
      "button_label": "Ver basquete",
      "mobile_image": {
-      "url": "/fotos/17_1080.webp",
-      "width": 1080,
-      "height": 1900
+      "url": "/fotos/17_1440.webp",
+      "width": 1440,
+      "height": 2533
      }
     }
    ],
@@ -2072,8 +2072,8 @@
     "is_template": true
    }
   ],
-  "version": 13,
-  "published_at": "2026-12-28T20:37:38.849Z",
+  "version": 14,
+  "published_at": "2026-12-28T22:18:44.272Z",
   "store_name": "Embalo",
   "preview": false
  }
