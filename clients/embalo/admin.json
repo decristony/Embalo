@@ -1,0 +1,17 @@
+{
+  "name": "Embalo",
+  "logo": "logo.svg",
+  "symbol": "simbolo.svg",
+  "language": "ptBR",
+  "colors": {
+    "primary": "#4f7d12",
+    "primary_dark": "#3b5f0d",
+    "background": "#f6f8f2",
+    "hover": "#edf2e5",
+    "highlight": "#dcebc4",
+    "text": "#10140c",
+    "muted": "#56604c"
+  },
+  "logo_dark": "logo-escuro.svg",
+  "css": "painel.css"
+}

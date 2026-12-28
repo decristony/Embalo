@@ -1,0 +1,2080 @@
+{
+ "regions": [
+  {
+   "id": "reg_01MAYSS8PZ259JRQNZRQE0TKK0",
+   "name": "Brasil",
+   "currency_code": "brl",
+   "countries": [
+    {
+     "iso_2": "br"
+    }
+   ]
+  }
+ ],
+ "products": [
+  {
+   "id": "prod_01MAYSVF4K37FV5F1QPTFN12KN",
+   "handle": "bola-de-basquete-quadra",
+   "title": "Bola de Basquete Quadra",
+   "subtitle": null,
+   "description": "Superfície granulada para melhor pegada.",
+   "thumbnail": "/fotos/01_2000.webp",
+   "material": null,
+   "created_at": "2026-12-28T17:06:00.993Z",
+   "collection_id": null,
+   "images": [
+    {
+     "id": "img_01MAZ2RDQXECWEFEP5H25YMGRF",
+     "url": "/fotos/01_2000.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYSVF4MZSTNJ692JMS1RJ6Q",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "7"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYSVEVTV4ARYB9P5M1F7BW3",
+     "name": "Basquete",
+     "handle": "basquete"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYSVFE9P4NDDP8HDTZ9FWVX",
+     "title": "7",
+     "sku": "EMB-39624898-7",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MZSTNJ692JMS1RJ6Q",
+       "value": "7"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/01_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 139.9,
+      "original_amount": 139.9,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYSVF4K6FXKBM63CZC32HX6",
+   "handle": "tenis-treino-branco",
+   "title": "Tênis Treino Branco",
+   "subtitle": null,
+   "description": "Cabedal em sintético liso, para academia e uso diário.",
+   "thumbnail": "/fotos/02_2000.webp",
+   "material": null,
+   "created_at": "2026-12-28T17:06:00.993Z",
+   "collection_id": null,
+   "images": [
+    {
+     "id": "img_01MAZ2RCNW6QFCY74CT18WJNZQ",
+     "url": "/fotos/02_2000.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYSVF4MZ7RDJAJNFCQG3VP5",
+     "title": "Numeração",
+     "values": [
+      {
+       "value": "34"
+      },
+      {
+       "value": "35"
+      },
+      {
+       "value": "36"
+      },
+      {
+       "value": "37"
+      },
+      {
+       "value": "38"
+      },
+      {
+       "value": "39"
+      },
+      {
+       "value": "40"
+      },
+      {
+       "value": "41"
+      },
+      {
+       "value": "42"
+      },
+      {
+       "value": "43"
+      },
+      {
+       "value": "44"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYSVEQ6VPYXZS3KRDR7RMBK",
+     "name": "Calçados",
+     "handle": "calcados"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYSVFEAVGXARD7QJ9Z5M1JJ",
+     "title": "34",
+     "sku": "EMB-6705219-34",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MZ7RDJAJNFCQG3VP5",
+       "value": "34"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/02_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279.9,
+      "original_amount": 279.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEB3YZ7F60G4M02HCZ8",
+     "title": "36",
+     "sku": "EMB-6705219-36",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MZ7RDJAJNFCQG3VP5",
+       "value": "36"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/02_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279.9,
+      "original_amount": 279.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEB7T9N1C1QX3AB5JZE",
+     "title": "35",
+     "sku": "EMB-6705219-35",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MZ7RDJAJNFCQG3VP5",
+       "value": "35"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/02_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279.9,
+      "original_amount": 279.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEBX4N0G2JH5Q73RBBC",
+     "title": "37",
+     "sku": "EMB-6705219-37",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MZ7RDJAJNFCQG3VP5",
+       "value": "37"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/02_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279.9,
+      "original_amount": 279.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEC9AABM09T1WQK0P6G",
+     "title": "40",
+     "sku": "EMB-6705219-40",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MZ7RDJAJNFCQG3VP5",
+       "value": "40"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/02_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279.9,
+      "original_amount": 279.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFECA9FSBM9S67KGN4DV",
+     "title": "38",
+     "sku": "EMB-6705219-38",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MZ7RDJAJNFCQG3VP5",
+       "value": "38"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/02_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279.9,
+      "original_amount": 279.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFECJH2BZXAJBNBQ2RPK",
+     "title": "39",
+     "sku": "EMB-6705219-39",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MZ7RDJAJNFCQG3VP5",
+       "value": "39"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/02_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279.9,
+      "original_amount": 279.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFED4F2367X39MMR7T2J",
+     "title": "43",
+     "sku": "EMB-6705219-43",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MZ7RDJAJNFCQG3VP5",
+       "value": "43"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/02_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279.9,
+      "original_amount": 279.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEDCC59THMSPZZGCWF0",
+     "title": "41",
+     "sku": "EMB-6705219-41",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MZ7RDJAJNFCQG3VP5",
+       "value": "41"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/02_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279.9,
+      "original_amount": 279.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEDFD3HQSFQ7KQ009PK",
+     "title": "42",
+     "sku": "EMB-6705219-42",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MZ7RDJAJNFCQG3VP5",
+       "value": "42"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/02_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279.9,
+      "original_amount": 279.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEEGR07K1817DWQHNFA",
+     "title": "44",
+     "sku": "EMB-6705219-44",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MZ7RDJAJNFCQG3VP5",
+       "value": "44"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/02_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 279.9,
+      "original_amount": 279.9,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYSVF4K6G8XS57BG0N1XF8A",
+   "handle": "tenis-retro-pista",
+   "title": "Tênis Retrô Pista",
+   "subtitle": null,
+   "description": "Cabedal sintético e solado de borracha com travas baixas.",
+   "thumbnail": "/fotos/03_2000.webp",
+   "material": null,
+   "created_at": "2026-12-28T17:06:00.993Z",
+   "collection_id": null,
+   "images": [
+    {
+     "id": "img_01MAZ2RCDMZRWDB4273S0DNCSK",
+     "url": "/fotos/03_2000.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYSVF4MFBWVSP4BWA6YKN81",
+     "title": "Numeração",
+     "values": [
+      {
+       "value": "36"
+      },
+      {
+       "value": "37"
+      },
+      {
+       "value": "38"
+      },
+      {
+       "value": "39"
+      },
+      {
+       "value": "40"
+      },
+      {
+       "value": "41"
+      },
+      {
+       "value": "42"
+      },
+      {
+       "value": "43"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYSVEQ6VPYXZS3KRDR7RMBK",
+     "name": "Calçados",
+     "handle": "calcados"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYSVFEER942D34N1J32TM0K",
+     "title": "36",
+     "sku": "EMB-28645960-36",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MFBWVSP4BWA6YKN81",
+       "value": "36"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/03_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 369.9,
+      "original_amount": 369.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEERT8ZCFW4E3JTECSW",
+     "title": "37",
+     "sku": "EMB-28645960-37",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MFBWVSP4BWA6YKN81",
+       "value": "37"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/03_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 369.9,
+      "original_amount": 369.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEF7QX8ZVJPFE0Y7D0Q",
+     "title": "39",
+     "sku": "EMB-28645960-39",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MFBWVSP4BWA6YKN81",
+       "value": "39"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/03_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 369.9,
+      "original_amount": 369.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEFADD6DQE0NZDG4WFV",
+     "title": "38",
+     "sku": "EMB-28645960-38",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MFBWVSP4BWA6YKN81",
+       "value": "38"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/03_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 369.9,
+      "original_amount": 369.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEFS4T2SDT8V772QG5N",
+     "title": "40",
+     "sku": "EMB-28645960-40",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MFBWVSP4BWA6YKN81",
+       "value": "40"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/03_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 369.9,
+      "original_amount": 369.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEG693J888MWY319YEZ",
+     "title": "42",
+     "sku": "EMB-28645960-42",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MFBWVSP4BWA6YKN81",
+       "value": "42"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/03_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 369.9,
+      "original_amount": 369.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEGE8YAS79CCFWM0N5K",
+     "title": "41",
+     "sku": "EMB-28645960-41",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MFBWVSP4BWA6YKN81",
+       "value": "41"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/03_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 369.9,
+      "original_amount": 369.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEGG2KASJ2GMNNBTVWV",
+     "title": "43",
+     "sku": "EMB-28645960-43",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MFBWVSP4BWA6YKN81",
+       "value": "43"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/03_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 369.9,
+      "original_amount": 369.9,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYSVF4K739GJJ1VNT3RV7R6",
+   "handle": "tenis-leve-malha",
+   "title": "Tênis Leve Malha",
+   "subtitle": null,
+   "description": "Cabedal em malha e solado de EVA, para corrida leve e caminhada.",
+   "thumbnail": "/fotos/04_2000.webp",
+   "material": null,
+   "created_at": "2026-12-28T17:06:00.993Z",
+   "collection_id": null,
+   "images": [
+    {
+     "id": "img_01MAZ2RC359JQHHRME7ZSWAEQR",
+     "url": "/fotos/04_2000.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYSVF4M32V2G2BCYM4WFFF8",
+     "title": "Numeração",
+     "values": [
+      {
+       "value": "34"
+      },
+      {
+       "value": "35"
+      },
+      {
+       "value": "36"
+      },
+      {
+       "value": "37"
+      },
+      {
+       "value": "38"
+      },
+      {
+       "value": "39"
+      },
+      {
+       "value": "40"
+      },
+      {
+       "value": "41"
+      },
+      {
+       "value": "42"
+      },
+      {
+       "value": "43"
+      },
+      {
+       "value": "44"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYSVEQ6VPYXZS3KRDR7RMBK",
+     "name": "Calçados",
+     "handle": "calcados"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYSVFEH0BTYAQ176BQDFK1S",
+     "title": "34",
+     "sku": "EMB-23491456-34",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M32V2G2BCYM4WFFF8",
+       "value": "34"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 329.9,
+      "original_amount": 399.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEHGE5YTE580QW1SVQH",
+     "title": "36",
+     "sku": "EMB-23491456-36",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M32V2G2BCYM4WFFF8",
+       "value": "36"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 329.9,
+      "original_amount": 399.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEHQZXWWPZH6DBWDKZS",
+     "title": "35",
+     "sku": "EMB-23491456-35",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M32V2G2BCYM4WFFF8",
+       "value": "35"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 329.9,
+      "original_amount": 399.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEJ16YG3TJ5CY0D0VVF",
+     "title": "39",
+     "sku": "EMB-23491456-39",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M32V2G2BCYM4WFFF8",
+       "value": "39"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 329.9,
+      "original_amount": 399.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEJCC9FV3PR6KW75APT",
+     "title": "38",
+     "sku": "EMB-23491456-38",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M32V2G2BCYM4WFFF8",
+       "value": "38"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 329.9,
+      "original_amount": 399.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEJEBXSV920Y6DV95RH",
+     "title": "37",
+     "sku": "EMB-23491456-37",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M32V2G2BCYM4WFFF8",
+       "value": "37"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 329.9,
+      "original_amount": 399.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEKEYGAMS4DC3TGCKDZ",
+     "title": "41",
+     "sku": "EMB-23491456-41",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M32V2G2BCYM4WFFF8",
+       "value": "41"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 329.9,
+      "original_amount": 399.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEKPPAQC4KZGV282WPS",
+     "title": "40",
+     "sku": "EMB-23491456-40",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M32V2G2BCYM4WFFF8",
+       "value": "40"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 329.9,
+      "original_amount": 399.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEKYXKBACYQN532PNVY",
+     "title": "42",
+     "sku": "EMB-23491456-42",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M32V2G2BCYM4WFFF8",
+       "value": "42"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 329.9,
+      "original_amount": 399.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEM8CJDEG1NWAKWCR8J",
+     "title": "43",
+     "sku": "EMB-23491456-43",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M32V2G2BCYM4WFFF8",
+       "value": "43"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 329.9,
+      "original_amount": 399.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEMP86ASKFSJK073Y18",
+     "title": "44",
+     "sku": "EMB-23491456-44",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M32V2G2BCYM4WFFF8",
+       "value": "44"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/04_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 329.9,
+      "original_amount": 399.9,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYSVF4K7TYH0FF52NMVARHB",
+   "handle": "garrafa-inox-750-ml",
+   "title": "Garrafa Inox 750 ml",
+   "subtitle": null,
+   "description": "Aço inoxidável com tampa de rosca e alça.",
+   "thumbnail": "/fotos/05_2000.webp",
+   "material": null,
+   "created_at": "2026-12-28T17:06:00.993Z",
+   "collection_id": null,
+   "images": [
+    {
+     "id": "img_01MAZ2RE3AFTDGDDC0KNQZFCBV",
+     "url": "/fotos/05_2000.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYSVF4KV5GBVS3YZN78K9AT",
+     "title": "Modelo",
+     "values": [
+      {
+       "value": "750 ml"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYSVETVAQW851PNXVBB6N2P",
+     "name": "Treino",
+     "handle": "treino"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYSVFE8FH9H26Q8ZXHJ2GE0",
+     "title": "750 ml",
+     "sku": "EMB-7815024-750-ml",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4KV5GBVS3YZN78K9AT",
+       "value": "750 ml"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/05_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 89.9,
+      "original_amount": 89.9,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYSVF4KKZFDP6YWNNA5JVYK",
+   "handle": "camiseta-treino-preta",
+   "title": "Camiseta Treino Preta",
+   "subtitle": null,
+   "description": "Malha leve de gola redonda.",
+   "thumbnail": "/fotos/06_2000.webp",
+   "material": null,
+   "created_at": "2026-12-28T17:06:00.993Z",
+   "collection_id": null,
+   "images": [
+    {
+     "id": "img_01MAZ2RCX8K49XRFNBP09R85JE",
+     "url": "/fotos/06_2000.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYSVF4MTHRD5FRPBNYA2GD6",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "P"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYSVES2GRZB6MFMZ9TA4KZM",
+     "name": "Roupas",
+     "handle": "roupas"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYSVFEA73G500RF5EMEK8Z6",
+     "title": "G",
+     "sku": "EMB-8532616-g",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MTHRD5FRPBNYA2GD6",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/06_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 79.9,
+      "original_amount": 99.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEAE20S83MV6XWRD7CA",
+     "title": "GG",
+     "sku": "EMB-8532616-gg",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MTHRD5FRPBNYA2GD6",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/06_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 79.9,
+      "original_amount": 99.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEAWCAD8FETACYAPZZF",
+     "title": "M",
+     "sku": "EMB-8532616-m",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MTHRD5FRPBNYA2GD6",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/06_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 79.9,
+      "original_amount": 99.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFEAWHBDMD0F52D3V26P",
+     "title": "P",
+     "sku": "EMB-8532616-p",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MTHRD5FRPBNYA2GD6",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/06_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 79.9,
+      "original_amount": 99.9,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYSVF4KQA5X3JWTEWDPNPRX",
+   "handle": "camiseta-treino-branca",
+   "title": "Camiseta Treino Branca",
+   "subtitle": null,
+   "description": "Malha leve de gola redonda.",
+   "thumbnail": "/fotos/07_2000.webp",
+   "material": null,
+   "created_at": "2026-12-28T17:06:00.993Z",
+   "collection_id": null,
+   "images": [
+    {
+     "id": "img_01MAZ2RDXX8B1CKXQSCG6CFSQ4",
+     "url": "/fotos/07_2000.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYSVF4M5C2BYP5T23EZRAP1",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "G"
+      },
+      {
+       "value": "GG"
+      },
+      {
+       "value": "M"
+      },
+      {
+       "value": "P"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYSVES2GRZB6MFMZ9TA4KZM",
+     "name": "Roupas",
+     "handle": "roupas"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYSVFE83GXC0WA8KC0VVXWD",
+     "title": "G",
+     "sku": "EMB-12039633-g",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M5C2BYP5T23EZRAP1",
+       "value": "G"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/07_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 79.9,
+      "original_amount": 79.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFE840DJYY35E7E9WPH3",
+     "title": "GG",
+     "sku": "EMB-12039633-gg",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M5C2BYP5T23EZRAP1",
+       "value": "GG"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/07_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 79.9,
+      "original_amount": 79.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFE8KERYAE33Z0JPV2T1",
+     "title": "P",
+     "sku": "EMB-12039633-p",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M5C2BYP5T23EZRAP1",
+       "value": "P"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/07_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 79.9,
+      "original_amount": 79.9,
+      "currency_code": "brl"
+     }
+    },
+    {
+     "id": "variant_01MAYSVFE8ND51TW81CSPX34A6",
+     "title": "M",
+     "sku": "EMB-12039633-m",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4M5C2BYP5T23EZRAP1",
+       "value": "M"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/07_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 79.9,
+      "original_amount": 79.9,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYSVF4KTATT4C36MBS5FKRJ",
+   "handle": "bola-de-campo-classica",
+   "title": "Bola de Campo Clássica",
+   "subtitle": null,
+   "description": "Gomos pretos e brancos, tamanho oficial de campo.",
+   "thumbnail": "/fotos/08_2000.webp",
+   "material": null,
+   "created_at": "2026-12-28T17:06:00.993Z",
+   "collection_id": null,
+   "images": [
+    {
+     "id": "img_01MAZ881HS5EJRK86Q1N4JYMCT",
+     "url": "/fotos/08_2000.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYSVF4MGHS1SM6RA6H63K7T",
+     "title": "Tamanho",
+     "values": [
+      {
+       "value": "5"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYSVESX5AQEG9PZ83S4ZSPX",
+     "name": "Futebol",
+     "handle": "futebol"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYSVFE9DFFWK1KTH0FWHJQ9",
+     "title": "5",
+     "sku": "EMB-364308-5",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MGHS1SM6RA6H63K7T",
+       "value": "5"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/08_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 119.9,
+      "original_amount": 119.9,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYSVF4KVMFS1E04VY5G59GC",
+   "handle": "mochila-de-treino",
+   "title": "Mochila de Treino",
+   "subtitle": null,
+   "description": "Compartimento principal amplo e bolsos laterais.",
+   "thumbnail": "/fotos/09_2000.webp",
+   "material": null,
+   "created_at": "2026-12-28T17:06:00.993Z",
+   "collection_id": null,
+   "images": [
+    {
+     "id": "img_01MAZ2RD3B5P9KDK06PYDAKV6J",
+     "url": "/fotos/09_2000.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYSVF4MGWKC3JQ4QGFC8CG6",
+     "title": "Cor",
+     "values": [
+      {
+       "value": "Preta"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYSVETVAQW851PNXVBB6N2P",
+     "name": "Treino",
+     "handle": "treino"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYSVFE91THA104N3AE00A7Q",
+     "title": "Preta",
+     "sku": "EMB-13869858-preta",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MGWKC3JQ4QGFC8CG6",
+       "value": "Preta"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/09_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 189.9,
+      "original_amount": 229.9,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYSVF4KY25KQK4G26TQ63PK",
+   "handle": "par-de-halteres-5-kg",
+   "title": "Par de Halteres 5 kg",
+   "subtitle": null,
+   "description": "Dois halteres sextavados emborrachados.",
+   "thumbnail": "/fotos/10_2000.webp",
+   "material": null,
+   "created_at": "2026-12-28T17:06:00.993Z",
+   "collection_id": null,
+   "images": [
+    {
+     "id": "img_01MAZ2RDA3WSKF4W9W5SS2PT0S",
+     "url": "/fotos/10_2000.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYSVF4MF5Q34WJRD024390W",
+     "title": "Peso",
+     "values": [
+      {
+       "value": "5 kg"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYSVETVAQW851PNXVBB6N2P",
+     "name": "Treino",
+     "handle": "treino"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYSVFE9372TNRYAG79PX5WC",
+     "title": "5 kg",
+     "sku": "EMB-37887283-5-kg",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4MF5Q34WJRD024390W",
+       "value": "5 kg"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/10_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 189.9,
+      "original_amount": 219.9,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  },
+  {
+   "id": "prod_01MAYSVF4KZPPVGKVM7082SMPP",
+   "handle": "corda-de-pular",
+   "title": "Corda de Pular",
+   "subtitle": null,
+   "description": "Cabo ajustável e pegadas antiderrapantes. A garrafa da foto não acompanha.",
+   "thumbnail": "/fotos/11_2000.webp",
+   "material": null,
+   "created_at": "2026-12-28T17:06:00.992Z",
+   "collection_id": null,
+   "images": [
+    {
+     "id": "img_01MAZ2REAC9JER0AQYD4GF3QHF",
+     "url": "/fotos/11_2000.webp",
+     "rank": 0
+    }
+   ],
+   "options": [
+    {
+     "id": "opt_01MAYSVF4K5KWQYRDQXCV42NT1",
+     "title": "Modelo",
+     "values": [
+      {
+       "value": "Único"
+      }
+     ]
+    }
+   ],
+   "categories": [
+    {
+     "id": "pcat_01MAYSVETVAQW851PNXVBB6N2P",
+     "name": "Treino",
+     "handle": "treino"
+    }
+   ],
+   "variants": [
+    {
+     "id": "variant_01MAYSVFE70A7ADVA9FN15J5VD",
+     "title": "Único",
+     "sku": "EMB-8032761-unico",
+     "manage_inventory": true,
+     "allow_backorder": false,
+     "inventory_quantity": 8,
+     "options": [
+      {
+       "option_id": "opt_01MAYSVF4K5KWQYRDQXCV42NT1",
+       "value": "Único"
+      }
+     ],
+     "images": [
+      {
+       "url": "/fotos/11_2000.webp"
+      }
+     ],
+     "calculated_price": {
+      "calculated_amount": 39.9,
+      "original_amount": 39.9,
+      "currency_code": "brl"
+     }
+    }
+   ]
+  }
+ ],
+ "product_categories": [
+  {
+   "id": "pcat_01MAYSVEQ6VPYXZS3KRDR7RMBK",
+   "name": "Calçados",
+   "handle": "calcados",
+   "description": "",
+   "rank": 0,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MAYSVES2GRZB6MFMZ9TA4KZM",
+   "name": "Roupas",
+   "handle": "roupas",
+   "description": "",
+   "rank": 1,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MAYSVESX5AQEG9PZ83S4ZSPX",
+   "name": "Futebol",
+   "handle": "futebol",
+   "description": "",
+   "rank": 2,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MAYSVETVAQW851PNXVBB6N2P",
+   "name": "Treino",
+   "handle": "treino",
+   "description": "",
+   "rank": 3,
+   "parent_category_id": null
+  },
+  {
+   "id": "pcat_01MAYSVEVTV4ARYB9P5M1F7BW3",
+   "name": "Basquete",
+   "handle": "basquete",
+   "description": "",
+   "rank": 4,
+   "parent_category_id": null
+  }
+ ],
+ "collections": [],
+ "appearance": {
+  "theme": "embalo",
+  "colors": {
+   "primary": "#8fd62e",
+   "accent": "#8fd62e",
+   "header_bg": "#07080a",
+   "announcement_bg": "#141613"
+  },
+  "on_colors": {
+   "primary": "#111111",
+   "accent": "#111111",
+   "header_bg": "#ffffff",
+   "announcement_bg": "#ffffff"
+  },
+  "banners": {
+   "home-hero": [
+    {
+     "id": "home-hero-capa",
+     "alt": "Mulher em posição de largada na pista, à noite, sob o refletor",
+     "link": "/busca",
+     "slot": "home-hero",
+     "focal": null,
+     "image": {
+      "url": "/fotos/12_3600.webp",
+      "width": 3600,
+      "height": 1600
+     },
+     "title": "Pega o embalo",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Tênis, bola e equipamento para correr, jogar e treinar.",
+     "starts_at": null,
+     "button_label": "Ver coleção",
+     "mobile_image": {
+      "url": "/fotos/13_1080.webp",
+      "width": 1080,
+      "height": 1900
+     }
+    },
+    {
+     "id": "home-hero-tenis",
+     "alt": "Tênis claro de malha no ar, com o cadarço solto",
+     "link": "/produto/tenis-leve-malha",
+     "slot": "home-hero",
+     "focal": null,
+     "image": {
+      "url": "/fotos/14_3600.webp",
+      "width": 3600,
+      "height": 1600
+     },
+     "title": "Leve na arrancada",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Tênis Leve Malha, de R$ 399,90 por R$ 329,90.",
+     "starts_at": null,
+     "button_label": "Ver tênis",
+     "mobile_image": {
+      "url": "/fotos/15_1080.webp",
+      "width": 1080,
+      "height": 1900
+     }
+    },
+    {
+     "id": "home-hero-quadra",
+     "alt": "Homem de regata branca gira a bola de basquete no dedo, sob um facho de luz",
+     "link": "/categoria/basquete",
+     "slot": "home-hero",
+     "focal": null,
+     "image": {
+      "url": "/fotos/16_3600.webp",
+      "width": 3600,
+      "height": 1600
+     },
+     "title": "A quadra é sua",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Bola de Basquete Quadra, por R$ 139,90.",
+     "starts_at": null,
+     "button_label": "Ver basquete",
+     "mobile_image": {
+      "url": "/fotos/17_1080.webp",
+      "width": 1080,
+      "height": 1900
+     }
+    }
+   ],
+   "home-categories": [
+    {
+     "id": "home-categories-cat-calcados",
+     "alt": "Calçados",
+     "link": "/categoria/calcados",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/18_420.webp",
+      "width": 420,
+      "height": 420
+     },
+     "title": "Calçados",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "home-categories-cat-roupas",
+     "alt": "Roupas",
+     "link": "/categoria/roupas",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/19_420.webp",
+      "width": 420,
+      "height": 420
+     },
+     "title": "Roupas",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "home-categories-cat-futebol",
+     "alt": "Futebol",
+     "link": "/categoria/futebol",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/20_420.webp",
+      "width": 420,
+      "height": 420
+     },
+     "title": "Futebol",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "home-categories-cat-treino",
+     "alt": "Treino",
+     "link": "/categoria/treino",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/21_420.webp",
+      "width": 420,
+      "height": 420
+     },
+     "title": "Treino",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    },
+    {
+     "id": "home-categories-cat-basquete",
+     "alt": "Basquete",
+     "link": "/categoria/basquete",
+     "slot": "home-categories",
+     "focal": null,
+     "image": {
+      "url": "/fotos/22_420.webp",
+      "width": 420,
+      "height": 420
+     },
+     "title": "Basquete",
+     "active": true,
+     "ends_at": null,
+     "subtitle": null,
+     "starts_at": null,
+     "button_label": null,
+     "mobile_image": null
+    }
+   ],
+   "home-offer": [
+    {
+     "id": "home-offer-oferta",
+     "alt": "Homem de camiseta preta, de perfil, olhando para a câmera",
+     "link": "/produto/camiseta-treino-preta",
+     "slot": "home-offer",
+     "focal": null,
+     "image": {
+      "url": "/fotos/23_2600.webp",
+      "width": 2600,
+      "height": 1100
+     },
+     "title": "Camiseta Treino Preta por R$ 79,90",
+     "active": true,
+     "ends_at": null,
+     "subtitle": "Era R$ 99,90.",
+     "starts_at": null,
+     "button_label": "Ver camiseta",
+     "mobile_image": {
+      "url": "/fotos/24_1080.webp",
+      "width": 1080,
+      "height": 1700
+     }
+    }
+   ]
+  },
+  "texts": {
+   "announcement": "Trocas em 7 dias · Frete calculado no checkout",
+   "home_title": "Pega o embalo",
+   "home_intro": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "text": "A luz acende.",
+        "type": "text"
+       }
+      ]
+     },
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "text": "A pista é sua.",
+        "type": "text"
+       }
+      ]
+     }
+    ]
+   },
+   "care": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Você tem 7 dias para desistir da compra a partir do recebimento. O frete aparece no checkout, antes do pagamento."
+       }
+      ]
+     }
+    ]
+   },
+   "footer_about": {
+    "type": "doc",
+    "content": [
+     {
+      "type": "paragraph",
+      "content": [
+       {
+        "type": "text",
+        "text": "Equipamento para correr, jogar e treinar. Marca fictícia, criada para demonstração."
+       }
+      ]
+     }
+    ]
+   },
+   "contact_email": "",
+   "contact_whatsapp": "",
+   "contact_hours": "Segunda a sexta, das 9h às 18h",
+   "company_info": "",
+   "instagram": ""
+  },
+  "pages": [
+   {
+    "handle": "sobre",
+    "title": "Sobre nós",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "text": "A Embalo reúne o básico de quem treina: tênis, roupa, bola e acessório.",
+         "type": "text"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "text": "A gente escolhe pouca coisa e descreve cada uma sem exagero: material, medida e para que serve.",
+         "type": "text"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "text": "A Embalo é uma marca fictícia, criada para demonstração. Os produtos e os preços são exemplos e nenhuma compra é cobrada.",
+         "type": "text"
+        }
+       ]
+      }
+     ]
+    },
+    "legal": false,
+    "is_template": false
+   },
+   {
+    "handle": "contato",
+    "title": "Fale conosco",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Estamos à disposição para ajudar. Use os canais abaixo."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": false,
+    "is_template": false
+   },
+   {
+    "handle": "politica-de-privacidade",
+    "title": "Política de privacidade",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Esta política explica quais dados pessoais coletamos, para quê, por quanto tempo os guardamos e como você pode exercer seus direitos previstos na Lei Geral de Proteção de Dados (Lei 13.709/2018)."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Dados coletados: nome, e-mail, telefone, CPF e endereço, para processar pedidos, entregar produtos, emitir nota fiscal e prestar atendimento."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Para falar sobre seus dados, entre em contato pelos canais da página de contato."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": true,
+    "is_template": true
+   },
+   {
+    "handle": "trocas-e-devolucoes",
+    "title": "Trocas e devoluções",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Compras feitas pela internet podem ser canceladas em até 7 dias corridos a partir do recebimento (art. 49 do Código de Defesa do Consumidor), com devolução integral do valor pago."
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Para solicitar troca ou devolução, entre em contato informando o número do pedido."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": true,
+    "is_template": true
+   },
+   {
+    "handle": "termos-de-uso",
+    "title": "Termos de uso",
+    "body": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "[MODELO — revise este texto com o seu jurídico antes de abrir a loja. Ele não é um texto final.]"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ao usar este site você concorda com estes termos. Preços e disponibilidade podem mudar sem aviso; o valor válido é o exibido no momento da finalização do pedido."
+        }
+       ]
+      }
+     ]
+    },
+    "legal": true,
+    "is_template": true
+   }
+  ],
+  "version": 13,
+  "published_at": "2026-12-28T20:37:38.849Z",
+  "store_name": "Embalo",
+  "preview": false
+ }
+}
